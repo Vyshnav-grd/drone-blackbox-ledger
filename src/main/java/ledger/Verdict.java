@@ -1,0 +1,3 @@
+package ledger;
+
+public enum Verdict { OK, NEAR_MISS, CHAIN_GAP, COLLISION, IMPOSSIBLE_MOVE, REPLAY, BROKEN_LINK }
