@@ -31,7 +31,7 @@ The viewer loads Three.js from a CDN, uses HTTP (no WebSocket) and shows the lat
 `-XX:+UseZGC -XX:+ZGenerational -Xms2g -Xmx2g`
 
 ## Credits
-Concept and requirements: me. Code and tests: written with Claude (AI).
+Concept and requirements: me. Code and tests: written with Claude .
 
 ## Known issues
 - Only the second drone in a collision is flagged.
